@@ -37,6 +37,12 @@
 
 > **Note on PS4 Save Encryption:** PS4 saves inside `/user/home/<userId>/savedata/` are tied to the local Account ID (`account_id`) of the profile that created them. Restoring saves onto the same user profile works immediately; if moving to a fresh profile or console, ensure your offline `account_id` matches (e.g., via Apollo Save Tool).
 
-## Support & Credits
+## Credits & Acknowledgments
+* Built with the **[OpenOrbis PS4 Toolchain](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain)** — special thanks to the **OpenOrbis Team** (Specter, CrazyVoid, maxton, Kiwidog, IDC, flatz, and all contributors) for making open PS4 homebrew development possible without official SDK tools.
 * **Developer:** [@cutiefly](https://jessyclement2026.github.io/cutiefly/)
 * **Support:** savevault@atomicmail.io
+
+## License — All Rights Reserved
+Copyright &copy; 2026 **@cutiefly**. All Rights Reserved.
+
+This software and its associated binaries, assets, and underlying source code are proprietary. You are granted permission solely to download and run the official `.pkg` release on your personal PlayStation 4 console. **You may not copy, modify, decompile, reverse-engineer, redistribute, or use any part of this code or software in your own projects without explicit written permission from the author.**

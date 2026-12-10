@@ -4,10 +4,16 @@
   <img src="icon0.png" alt="SaveVault PS4" width="180">
 </p>
 
-**SaveVault PS4** is a self-contained cloud save backup and restore utility for jailbroken PlayStation 4 consoles. Back up your game saves directly from your console to a dedicated cloud slot and restore them anytime—without needing a USB drive or PC.
+**SaveVault PS4** is a self-contained cloud and local save backup and restore utility for jailbroken PlayStation 4 consoles. Back up your game saves directly from your console to a dedicated cloud slot or local PS4 storage and restore them anytime—without needing a USB drive or PC.
+
+## NEW!
+* **Multi-Save Archive Bundling:** Select multiple game save folders at once (`[X]` to toggle individually or `[SQUARE]` to Select All) and pack them together into a single ZIP archive up to your tier's storage limit (**10 MB** Free / **25 MB** Pro).
+* **Local HDD Backup & Restore:** Switch anytime between Cloud Slot and Local HDD mode (`[L1]`) to create and restore unlimited offline save archives directly on `/data/SaveVault/backups/` with zero cooldowns.
+* **Smart Cooldown & PS4 Storage Tracking:** Displays live PS4 internal free storage (`KB` / `MB` / `GB`), tracks active cloud backup cooldown timers, and disables selection/uploads while on cooldown.
+* **Redesigned 4-Way D-Pad Navigation:** Dedicated D-Pad menus (`Status`, `Saves`, `Restore`, `Pro`) with `[X]` selection and `[CIRCLE]` back-to-home navigation.
 
 ## Features
-* **Direct Cloud Backup & Restore:** Scans your local PS4 savedata (`/user/home/<userId>/savedata/`), resolves real game titles from `param.sfo`, compresses the selected save into a ZIP archive, and uploads it directly over HTTPS.
+* **Direct Cloud & Local Backup & Restore:** Scans your local PS4 savedata (`/user/home/<userId>/savedata/`), resolves real game titles from `param.sfo`, compresses selected saves into a ZIP archive, and uploads over HTTPS or saves locally to `/data/SaveVault/backups/`.
 * **Hardware-Bound Console Slot:** Automatically binds your cloud slot to your console's unique hardware identifier—no username, email, or password required.
 * **Zero External Dependencies:** Built natively in C/C++ with custom 2D UI rendering, real-time synthesized background music & controller sound effects, and an integrated QR code activation flow.
 * **Mobile-Friendly Pro Upgrade:** Scan the on-screen QR code with your phone to copy the deposit address and submit your Bitcoin transaction ID effortlessly.
@@ -16,18 +22,24 @@
 
 | Feature | Free Tier | Pro Tier (30 Days) |
 | :--- | :--- | :--- |
-| **Cloud Save Slot** | 1 Game Save Slot | 1 Game Save Slot |
+| **Cloud Save Slot** | 1 Multi-Game Archive Slot | 1 Multi-Game Archive Slot |
 | **Max Archive Size** | **10 MB** | **25 MB** |
 | **Backup Cooldown** | 1 backup every 7 days | 1 backup every 24 hours |
 | **Restore Limit** | 1 restore every 7 days | 3 restores every 24 hours |
 | **Cloud Retention** | 14 days | 30 days |
+| **Local HDD Backup** | Unlimited (Free PS4 space) | Unlimited (Free PS4 space) |
 
 ## Controller Controls
-* **`[UP / DOWN]`** — Browse and select a local PS4 game save
-* **`[TRIANGLE]`** — Compress and upload the selected game save to your cloud slot
-* **`[SQUARE]`** — Download and restore your cloud backup to your PS4
-* **`[X]`** — Refresh account status and tier details
-* **`[CIRCLE]`** — Display QR code to upgrade to Pro (or press `[CIRCLE]` again to enter `tx_hash` manually)
+* **`[LEFT]`** — Open **Status** (account plan, cloud slot info, and PS4 free storage)
+* **`[UP]`** — Open **Saves** menu (or scroll up inside the save list)
+* **`[DOWN]`** — Open **Restore** menu (or scroll down inside the save list)
+* **`[RIGHT]`** — Open **Upgrade Pro** (QR code & Bitcoin `tx_hash` activation)
+* **`[X]`** — Select / check game saves in the Saves list (or enter `tx_hash` on the Pro screen)
+* **`[SQUARE]`** — Select All / Deselect All save folders in the Saves list (auto-fits within Cloud tier limit)
+* **`[TRIANGLE]`** — Compress and create backup archive (Cloud or Local HDD)
+* **`[L1]`** — Toggle between **Cloud Slot** and **Local HDD** mode (inside Saves & Restore menus)
+* **`[R1]`** — Restore saves from the active mode (inside Restore menu)
+* **`[CIRCLE]`** — Back / Return to Home Status screen from any menu
 * **`[OPTIONS]`** — Mute or unmute background music
 
 ## Installation
@@ -38,8 +50,8 @@
 > **Note on PS4 Save Encryption:** PS4 saves inside `/user/home/<userId>/savedata/` are tied to the local Account ID (`account_id`) of the profile that created them. Restoring saves onto the same user profile works immediately; if moving to a fresh profile or console, ensure your offline `account_id` matches (e.g., via Apollo Save Tool).
 
 ## Credits & Acknowledgments
-* Built with the **[OpenOrbis PS4 Toolchain](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain)** — special thanks to the **OpenOrbis Team** (Specter, CrazyVoid, maxton, Kiwidog, IDC, flatz, and all contributors) for making open PS4 homebrew development possible without official SDK tools.
-* **Developer:** [@cutiefly](https://jessyclement2026.github.io/cutiefly/)
+* Built with the **[OpenOrbis PS4 Toolchain]([https://github.com](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain))** — special thanks to the **OpenOrbis Team** (Specter, CrazyVoid, maxton, Kiwidog, IDC, flatz, and all contributors) for making open PS4 homebrew development possible without official SDK tools.
+* **Developer:** [@cutiefly]([https://github.io](https://jessyclement2026.github.io/cutiefly/))
 * **Support:** savevault@atomicmail.io
 
 ## License — All Rights Reserved

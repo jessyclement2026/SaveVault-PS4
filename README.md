@@ -51,6 +51,7 @@
 
 ## Credits & Acknowledgments
 * Built with the **[OpenOrbis PS4 Toolchain]([https://github.com](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain))** — special thanks to the **OpenOrbis Team** (Specter, CrazyVoid, maxton, Kiwidog, IDC, flatz, and all contributors) for making open PS4 homebrew development possible without official SDK tools.
+* Sandbox escape powered by **[ps4-libjbc](https://github.com/sleirsgoevy/ps4-libjbc)** by **[sleirsgoevy](https://github.com/sleirsgoevy/ps4-libjbc)**.
 * **Developer:** [@cutiefly]([https://github.io](https://jessyclement2026.github.io/cutiefly/))
 * **Support:** savevault@atomicmail.io
 

@@ -20,6 +20,10 @@
   <img src="5.png" alt="Screenshot 5" width="48%">
   <img src="6.png" alt="Screenshot 6" width="48%">
 </p>
+<p align="center">
+  <img src="7.png" alt="Screenshot 7" width="48%">
+  <img src="8.png" alt="Screenshot 8" width="48%">
+</p>
 
 ## NEW!
 * **Multi-Save Archive Bundling:** Select multiple game save folders at once (`[X]` to toggle individually or `[SQUARE]` to Select All) and pack them together into a single ZIP archive up to your tier's storage limit (**10 MB** Free / **25 MB** Pro).

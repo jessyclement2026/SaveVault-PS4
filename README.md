@@ -6,6 +6,21 @@
 
 **SaveVault PS4** is a self-contained cloud and local save backup and restore utility for jailbroken PlayStation 4 consoles. Back up your game saves directly from your console to a dedicated cloud slot or local PS4 storage and restore them anytime—without needing a USB drive or PC.
 
+## Screenshots
+
+<p align="center">
+  <img src="1.png" alt="Screenshot 1" width="48%">
+  <img src="2.png" alt="Screenshot 2" width="48%">
+</p>
+<p align="center">
+  <img src="3.png" alt="Screenshot 3" width="48%">
+  <img src="4.png" alt="Screenshot 4" width="48%">
+</p>
+<p align="center">
+  <img src="5.png" alt="Screenshot 5" width="48%">
+  <img src="6.png" alt="Screenshot 6" width="48%">
+</p>
+
 ## NEW!
 * **Multi-Save Archive Bundling:** Select multiple game save folders at once (`[X]` to toggle individually or `[SQUARE]` to Select All) and pack them together into a single ZIP archive up to your tier's storage limit (**10 MB** Free / **25 MB** Pro).
 * **Local HDD Backup & Restore:** Switch anytime between Cloud Slot and Local HDD mode (`[L1]`) to create and restore unlimited offline save archives directly on `/data/SaveVault/backups/` with zero cooldowns.

@@ -70,6 +70,11 @@
 
 > **PS4 Save Encryption Note:** Saves in `/user/home/<userId>/savedata/` are bound to the local `account_id` that created them. Restoring on the same profile works immediately; when transferring across profiles or consoles, match the offline `account_id` first (e.g., via Apollo Save Tool).
 
+## Bug Reports & Feature Requests
+Have an idea for a new feature or ran into an issue on your PS4? Feedback and suggestions are always welcome!
+* **Open an Issue:** Submit bug reports, compatibility notes, or feature requests anytime on the [GitHub Issues](../../issues) tab.
+* **Helpful Details to Include:** When reporting a bug, please mention your **PS4 firmware version**, **GoldHEN version**, and the affected game's **`TITLE_ID`** (e.g., `CUSA00000`).
+
 ## Credits & Acknowledgments
 * Built with the [OpenOrbis PS4 Toolchain](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain) — thanks to the OpenOrbis Team for open PS4 homebrew tools.
 * Sandbox escape powered by [ps4-libjbc](https://github.com/sleirsgoevy/ps4-libjbc) by sleirsgoevy.

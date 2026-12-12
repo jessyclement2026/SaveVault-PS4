@@ -4,7 +4,7 @@
   <img src="icon0.png" alt="SaveVault PS4" width="180">
 </p>
 
-**SaveVault PS4** (`TITLE_ID: SAVV00001`) is a **100% free**, self-contained local and cloud save backup manager for jailbroken PlayStation 4 consoles. Bundle multiple game saves into ZIP archives and store them on your unlimited local PS4 drive or your hardware-bound cloud slot—without needing a PC or USB drive.
+**SaveVault PS4** (`TITLE_ID: SAVV00001`) is a **100% free**, self-contained local, USB, and cloud save backup manager for jailbroken PlayStation 4 consoles. Bundle multiple game saves into ZIP archives and store them on your internal PS4 drive, an external FAT32/exFAT USB stick, or your hardware-bound cloud slot—without needing a PC.
 
 ## Screenshots
 
@@ -24,33 +24,43 @@
   <img src="7.png" alt="Screenshot 7" width="48%">
   <img src="8.png" alt="Screenshot 8" width="48%">
 </p>
+<p align="center">
+  <img src="9.png" alt="Screenshot 9" width="48%">
+  <img src="10.png" alt="Screenshot 10" width="48%">
+</p>
+
+## What's New in v1.15
+* **USB Drive Save Backup & Restore:** Export single or multi-game save ZIP archives directly to `/mnt/usbX/SaveVault/` and browse/restore any `.zip` archive from your USB drive with an in-app D-Pad file picker.
+* **3-Way Storage Mode Cycling (`[L1]`):** Press `[L1]` in the Saves or Restore menus to switch seamlessly between **Cloud Slot**, **Local HDD**, and **USB Drive** modes, with live USB mount detection and free-space monitoring on the Status screen.
 
 ## What's New in v1.14
 * **Now 100% Free:** SaveVault PS4 is now completely free for everyone—every console gets **unlimited** Local HDD backups and a **5 MB** daily Cloud slot out of the box.
 * **Automatic In-App GitHub Updater:** Checks GitHub Releases on launch, prompts with **`[X]` Install / `[O]` Skip**, downloads the latest `.pkg` over modern TLS (`libcurl` + MbedTLS), and runs a detached BinLoader helper to update cleanly without USB drives.
-* **Refreshed Titanium Vault UI & About Screen:** Clean 1080p interface with live `v1.14` header badge, streamlined Local + Cloud status display, and a dedicated **`[RIGHT] About`** screen.
+* **Refreshed Titanium Vault UI & About Screen:** Clean 1080p interface with live version header badge, streamlined storage status display, and a dedicated **`[RIGHT] About`** screen.
 * **NIC MAC Hardware Fingerprint (`sceNetGetMacAddress`):** Generates a unique SHA-256 console ID from your PS4's network MAC address so every console gets a strictly isolated cloud slot.
 
 ## Core Features
-* **Multi-Save ZIP Archives:** Select multiple game saves (`[X]` to toggle or `[SQUARE]` to Select All) and compress them into a single ZIP archive—**unlimited** size in Local HDD mode or up to **5 MB** in Cloud mode.
-* **Instant Local & Cloud Switching:** Press `[L1]` anytime to switch between **Local HDD** (`/data/SaveVault/backups/`) and **Cloud Slot**.
-* **Automatic Title Detection & Storage Monitor:** Reads real game names from `param.sfo`, displays live PS4 free disk space (`KB` / `MB` / `GB`), and tracks cloud slot status.
+* **Multi-Save ZIP Archives:** Select multiple game saves (`[X]` to toggle or `[SQUARE]` to Select All) and compress them into a single ZIP archive—**unlimited** size in Local HDD and USB modes, or up to **5 MB** in Cloud mode.
+* **USB ZIP Export & In-App Browser:** Automatically detects mounted USB drives (`/mnt/usb0`–`/mnt/usb7`), exports timestamped ZIP archives to `/mnt/usbX/SaveVault/`, and lets you scroll through `.zip` files on USB to restore them anytime.
+* **Instant Storage Switching:** Press `[L1]` anytime to cycle between **Cloud Slot**, **Local HDD** (`/data/SaveVault/backups/`), and **USB Drive** (`/mnt/usbX/SaveVault/`).
+* **Automatic Title Detection & Storage Monitor:** Reads real game names from `param.sfo`, displays live PS4 internal and USB free disk space (`KB` / `MB` / `GB`), and tracks cloud slot status.
 * **Native Synth Audio & SFX:** Built-in synthesized background music (`[OPTIONS]` to mute) and tactile controller sound effects.
 
 ## Storage Modes
 * **Local HDD Storage:** Unlimited multi-game ZIP backups and restores at `/data/SaveVault/backups/`, constrained only by free PS4 internal space, with zero cooldowns.
+* **USB Drive Storage:** Unlimited multi-game ZIP exports and restores at `/mnt/usbX/SaveVault/` (supports FAT32 and exFAT drives; use exFAT for single archives larger than 4 GB).
 * **Cloud Slot:** 1 multi-game archive slot, **5 MB** max ZIP size, 1 backup and 1 restore every 24 hours, 14-day retention.
 
 ## Controls
-* **`[LEFT]`** — Open **Status** (local backup, cloud slot, and free PS4 storage)
-* **`[UP]`** — Open **Saves** menu (or move up in list)
-* **`[DOWN]`** — Open **Restore** menu (or move down in list)
+* **`[LEFT]`** — Open **Status** (local backup, USB drive, cloud slot, and free PS4 storage)
+* **`[UP]`** — Open **Saves** menu (or move up in game / USB ZIP list)
+* **`[DOWN]`** — Open **Restore** menu (or move down in game / USB ZIP list)
 * **`[RIGHT]`** — Open **About** screen (from Home/Status)
-* **`[L1]`** — Switch between **Local HDD** and **Cloud Slot** mode
+* **`[L1]`** — Cycle between **Cloud Slot**, **Local HDD**, and **USB Drive** modes
 * **`[X]`** — Toggle save selection or install an available update
 * **`[SQUARE]`** — Select or deselect all saves (auto-capped to the active storage limit)
-* **`[TRIANGLE]`** — Pack and save/upload the selected backup archive
-* **`[R1]`** — Restore saves from the active storage mode
+* **`[TRIANGLE]`** — Pack and save/export/upload the selected backup archive
+* **`[R1]`** — Restore saves from the active storage mode (or selected USB `.zip`)
 * **`[CIRCLE]`** — Return to Home Status or skip an update prompt
 * **`[OPTIONS]`** — Mute or unmute background audio
 

@@ -24,14 +24,6 @@
   <img src="7.png" alt="Screenshot 7" width="48%">
   <img src="8.png" alt="Screenshot 8" width="48%">
 </p>
-<p align="center">
-  <img src="9.png" alt="Screenshot 9" width="48%">
-  <img src="10.png" alt="Screenshot 10" width="48%">
-</p>
-<p align="center">
-  <img src="11.png" alt="Screenshot 11" width="48%">
-  <img src="12.png" alt="Screenshot 12" width="48%">
-</p>
 
 ## What's New in v1.14
 * **Now 100% Free:** SaveVault PS4 is now completely free for everyone—every console gets **unlimited** Local HDD backups and a **5 MB** daily Cloud slot out of the box.

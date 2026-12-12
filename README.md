@@ -4,7 +4,7 @@
   <img src="icon0.png" alt="SaveVault PS4" width="180">
 </p>
 
-**SaveVault PS4** (`TITLE_ID: SAVV00001`) is a standalone save manager for jailbroken PlayStation 4 consoles. Archive game saves to your isolated cloud slot or local console storage and restore them anytime without a PC or USB drive.
+**SaveVault PS4** (`TITLE_ID: SAVV00001`) is a self-contained local and cloud save backup manager for jailbroken PlayStation 4 consoles. Bundle multiple game saves into ZIP archives and store them on your unlimited local PS4 drive or your hardware-bound cloud slot—without needing a PC or USB drive.
 
 ## Screenshots
 
@@ -34,31 +34,30 @@
 </p>
 
 ## What's New in v1.13
-* **Automatic In-App GitHub Updater:** Checks GitHub Releases on startup, prompts with **`[X]` Install / `[O]` Skip**, downloads the newest `.pkg` via `libcurl` + MbedTLS, and launches a detached BinLoader helper to replace the app cleanly without USB transfers.
-* **Titanium Vault UI & Live Version Header:** Refreshed 1080p visuals with gunmetal steel plates, machined bevels, champagne-gold trim, cyan accents, and a live `v1.13` header badge.
+* **Completely Unlocked Local & Cloud Backup:** No tiers or paywalls—every console gets **unlimited** Local HDD backups and a **5 MB** daily Cloud slot out of the box.
+* **Automatic In-App GitHub Updater:** Checks GitHub Releases on launch, prompts with **`[X]` Install / `[O]` Skip**, downloads the latest `.pkg` over modern TLS (`libcurl` + MbedTLS), and runs a detached BinLoader helper to update cleanly without USB drives.
+* **Refreshed Titanium Vault UI & About Screen:** Clean 1080p interface with live `v1.13` header badge, streamlined Local + Cloud status display, and a dedicated **`[RIGHT] About`** screen.
 * **NIC MAC Hardware Fingerprint (`sceNetGetMacAddress`):** Generates a unique SHA-256 console ID from your PS4's network MAC address so every console gets a strictly isolated cloud slot.
-* **Synced Pro Cooldowns & Quotas:** Aligns daily upload (`1 / 24h`) and restore (`3 / 24h`) timers with the backend so newly activated 30-day Pro accounts unlock right away.
 
 ## Core Features
-* **Multi-Save ZIP Archives:** Pick multiple save folders (`[X]` to toggle or `[SQUARE]` to Select All) and compress them into a single ZIP up to **10 MB** (Free) or **25 MB** (Pro).
-* **Offline Local HDD Mode:** Press `[L1]` in the Saves or Restore menu to manage unlimited local archives inside `/data/SaveVault/backups/` with zero cooldowns.
-* **Automatic Title Detection & Storage Monitor:** Reads real game names from `param.sfo`, displays free PS4 disk space (`KB` / `MB` / `GB`), and tracks active cooldown timers.
-* **Native Audio & QR Pro Activation:** Includes synthesized chiptune music (`[OPTIONS]` to mute), controller sound effects, and an on-screen QR code for mobile Bitcoin activation.
+* **Multi-Save ZIP Archives:** Select multiple game saves (`[X]` to toggle or `[SQUARE]` to Select All) and compress them into a single ZIP archive—**unlimited** size in Local HDD mode or up to **5 MB** in Cloud mode.
+* **Instant Local & Cloud Switching:** Press `[L1]` anytime to switch between **Local HDD** (`/data/SaveVault/backups/`) and **Cloud Slot**.
+* **Automatic Title Detection & Storage Monitor:** Reads real game names from `param.sfo`, displays live PS4 free disk space (`KB` / `MB` / `GB`), and tracks cloud slot status.
+* **Native Synth Audio & SFX:** Built-in synthesized background music (`[OPTIONS]` to mute) and tactile controller sound effects.
 
-## Plan Comparison
-* **Free Tier:** 1 multi-game cloud slot, **10 MB** max ZIP size, 1 backup / 1 restore per 7 days, 14-day cloud retention.
-* **Pro Tier (30 Days):** 1 multi-game cloud slot, **25 MB** max ZIP size, 1 backup / 3 restores every 24 hours, 30-day cloud retention.
-* **Local HDD Storage:** Unlimited backups and restores constrained only by free PS4 internal space.
+## Storage Modes
+* **Local HDD Storage:** Unlimited multi-game ZIP backups and restores at `/data/SaveVault/backups/`, constrained only by free PS4 internal space, with zero cooldowns.
+* **Cloud Slot:** 1 multi-game archive slot, **5 MB** max ZIP size, 1 backup and 1 restore every 24 hours, 14-day retention.
 
 ## Controls
-* **`[LEFT]`** — Open **Status** (plan tier, slot usage, and free console storage)
+* **`[LEFT]`** — Open **Status** (local backup, cloud slot, and free PS4 storage)
 * **`[UP]`** — Open **Saves** menu (or move up in list)
 * **`[DOWN]`** — Open **Restore** menu (or move down in list)
-* **`[RIGHT]`** — Open **Pro Upgrade** (QR code & `tx_hash` entry)
-* **`[X]`** — Toggle save selection, submit `tx_hash`, or install an available update
-* **`[SQUARE]`** — Select or deselect all saves (auto-capped to your cloud size limit)
-* **`[TRIANGLE]`** — Pack and upload/save the selected backup archive
-* **`[L1]`** — Switch between **Cloud Slot** and **Local HDD** mode
+* **`[RIGHT]`** — Open **About** screen (from Home/Status)
+* **`[L1]`** — Switch between **Local HDD** and **Cloud Slot** mode
+* **`[X]`** — Toggle save selection or install an available update
+* **`[SQUARE]`** — Select or deselect all saves (auto-capped to the active storage limit)
+* **`[TRIANGLE]`** — Pack and save/upload the selected backup archive
 * **`[R1]`** — Restore saves from the active storage mode
 * **`[CIRCLE]`** — Return to Home Status or skip an update prompt
 * **`[OPTIONS]`** — Mute or unmute background audio
@@ -66,7 +65,7 @@
 ## Installation
 1. Download **`IV0000-SAVV00001_00-SAVEVAULT0000000.pkg`** from the [Releases](../../releases) page.
 2. Install it via **GoldHEN -> Package Installer** *(keep **BinLoader Server** enabled in GoldHEN Settings so future in-app updates work automatically)*.
-3. Launch **SaveVault** from the PS4 home screen while online.
+3. Launch **SaveVault** from the PS4 home screen.
 
 > **PS4 Save Encryption Note:** Saves in `/user/home/<userId>/savedata/` are bound to the local `account_id` that created them. Restoring on the same profile works immediately; when transferring across profiles or consoles, match the offline `account_id` first (e.g., via Apollo Save Tool).
 

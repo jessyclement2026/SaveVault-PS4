@@ -4,7 +4,7 @@
   <img src="icon0.png" alt="SaveVault PS4" width="180">
 </p>
 
-**SaveVault PS4** (`TITLE_ID: SAVV00001`) is a self-contained local and cloud save backup manager for jailbroken PlayStation 4 consoles. Bundle multiple game saves into ZIP archives and store them on your unlimited local PS4 drive or your hardware-bound cloud slot—without needing a PC or USB drive.
+**SaveVault PS4** (`TITLE_ID: SAVV00001`) is a **100% free**, self-contained local and cloud save backup manager for jailbroken PlayStation 4 consoles. Bundle multiple game saves into ZIP archives and store them on your unlimited local PS4 drive or your hardware-bound cloud slot—without needing a PC or USB drive.
 
 ## Screenshots
 
@@ -33,10 +33,10 @@
   <img src="12.png" alt="Screenshot 12" width="48%">
 </p>
 
-## What's New in v1.13
-* **Completely Unlocked Local & Cloud Backup:** No tiers or paywalls—every console gets **unlimited** Local HDD backups and a **5 MB** daily Cloud slot out of the box.
+## What's New in v1.14
+* **Now 100% Free:** SaveVault PS4 is now completely free for everyone—every console gets **unlimited** Local HDD backups and a **5 MB** daily Cloud slot out of the box.
 * **Automatic In-App GitHub Updater:** Checks GitHub Releases on launch, prompts with **`[X]` Install / `[O]` Skip**, downloads the latest `.pkg` over modern TLS (`libcurl` + MbedTLS), and runs a detached BinLoader helper to update cleanly without USB drives.
-* **Refreshed Titanium Vault UI & About Screen:** Clean 1080p interface with live `v1.13` header badge, streamlined Local + Cloud status display, and a dedicated **`[RIGHT] About`** screen.
+* **Refreshed Titanium Vault UI & About Screen:** Clean 1080p interface with live `v1.14` header badge, streamlined Local + Cloud status display, and a dedicated **`[RIGHT] About`** screen.
 * **NIC MAC Hardware Fingerprint (`sceNetGetMacAddress`):** Generates a unique SHA-256 console ID from your PS4's network MAC address so every console gets a strictly isolated cloud slot.
 
 ## Core Features

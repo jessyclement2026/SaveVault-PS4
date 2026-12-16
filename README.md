@@ -88,6 +88,15 @@ Have an idea for a new feature or ran into an issue on your PS4? Feedback and su
 * **Developer:** [@cutiefly](https://jessyclement2026.github.io/cutiefly/)
 * **Support & Advertising:** savevault@atomicmail.io
 
+
+## Support / Donations
+
+If **SaveVault** helped you back up and protect your game saves and you'd like to keep the cloud server free or support further PS4 homebrew development:
+
+- **Bitcoin (BTC):** `bc1qt9wxjtq6th3nxmkwg5pa8jhskrn29z6zd7nvum`
+
+Starring the repository (⭐) or sharing test results on other PS4 firmwares also helps a lot!
+
 ## License — All Rights Reserved
 Copyright &copy; 2026 **@cutiefly**. All Rights Reserved.
 

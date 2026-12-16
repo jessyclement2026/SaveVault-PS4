@@ -29,6 +29,9 @@
   <img src="10.png" alt="Screenshot 10" width="48%">
 </p>
 
+## What's New in v1.16
+* **Community Support & Sponsor Space:** Added built-in support options to help keep the Cloud backup server 100% free for everyone, along with dedicated advertisement spots for creators, developers, and businesses to promote their websites, social media, and services.
+
 ## What's New in v1.15
 * **USB Drive Save Backup & Restore:** Export single or multi-game save ZIP archives directly to `/mnt/usbX/SaveVault/` and browse/restore any `.zip` archive from your USB drive with an in-app D-Pad file picker.
 * **3-Way Storage Mode Cycling (`[L1]`):** Press `[L1]` in the Saves or Restore menus to switch seamlessly between **Cloud Slot**, **Local HDD**, and **USB Drive** modes, with live USB mount detection and free-space monitoring on the Status screen.
@@ -50,6 +53,9 @@
 * **Local HDD Storage:** Unlimited multi-game ZIP backups and restores at `/data/SaveVault/backups/`, constrained only by free PS4 internal space, with zero cooldowns.
 * **USB Drive Storage:** Unlimited multi-game ZIP exports and restores at `/mnt/usbX/SaveVault/` (supports FAT32 and exFAT drives; use exFAT for single archives larger than 4 GB).
 * **Cloud Slot:** 1 multi-game archive slot, **5 MB** max ZIP size, 1 backup and 1 restore every 24 hours, 14-day retention.
+
+## Keeping the Cloud Free & Advertising
+To keep the SaveVault Cloud server running 100% free of charge for all users, v1.16 introduces built-in support options and ad placements. If you would like to help cover server hosting costs or promote your website, social media channels, or services directly to the PS4 homebrew community, check the sponsor section inside the app or reach out to `savevault@atomicmail.io` to claim an ad slot.
 
 ## Controls
 * **`[LEFT]`** — Open **Status** (local backup, USB drive, cloud slot, and free PS4 storage)
@@ -80,7 +86,7 @@ Have an idea for a new feature or ran into an issue on your PS4? Feedback and su
 * Built with the [OpenOrbis PS4 Toolchain](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain) — thanks to the OpenOrbis Team for open PS4 homebrew tools.
 * Sandbox escape powered by [ps4-libjbc](https://github.com/sleirsgoevy/ps4-libjbc) by sleirsgoevy.
 * **Developer:** [@cutiefly](https://jessyclement2026.github.io/cutiefly/)
-* **Support:** savevault@atomicmail.io
+* **Support & Advertising:** savevault@atomicmail.io
 
 ## License — All Rights Reserved
 Copyright &copy; 2026 **@cutiefly**. All Rights Reserved.
